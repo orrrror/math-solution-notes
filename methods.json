@@ -1,0 +1,33 @@
+{
+  "categories": [
+    {
+      "name": "変換",
+      "methods": [
+        {
+          "name": "逆に解いて代入",
+          "steps": [],
+          "notes": "",
+          "typical": ""
+        },
+        {
+          "name": "基本対称式に置換",
+          "steps": [],
+          "notes": "",
+          "typical": ""
+        },
+        {
+          "name": "ベクトル和分解",
+          "steps": [],
+          "notes": "",
+          "typical": ""
+        },
+        {
+          "name": "変換後固定",
+          "steps": [],
+          "notes": "",
+          "typical": ""
+        }
+      ]
+    }
+  ]
+}
